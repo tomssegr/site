@@ -37,19 +37,31 @@ a:hover {
 }
 
 .header-text {
-    flex: 1 1 260px; /* shrinks/wraps cleanly on narrow screens */
+    flex: 1 1 340px;
     min-width: 0;
 }
 
 .header-img {
-    max-width: 225px;
-    height: auto;
-    flex: 0 1 225px; /* caps width on mobile while staying flexible */
+    width: auto;
+    height: 9em;
+    border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+    .header-container {
+        gap: 1rem;
+    }
+
+    .header-img {
+        height: 6em;
+        width: auto;
+    }
 }
 
 .nav {
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
     gap: 0.35rem 0.6rem;
     line-height: 1.6;
 }
