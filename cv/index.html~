@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CV</title>
+  <link rel="icon" href="../assets/logo.png" type="image/png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <!-- HEADER:START -->
+    <div class="header-container">
+        <div class="header-text">
+            <h1>Thomas A. M. Seeger</h1>
+            <p class="credentials">
+                MSc, University of Guelph<br>
+                BSc, University of Waterloo<br>
+                Victoria, British Columbia<br>
+                <a href="mailto:tomssegr@gmail.com">tomssegr@gmail.com</a>
+            </p>
+        </div>
+        <img src="../assets/logo.png" alt="Logo" class="header-img">
+    </div>
+    <hr>
+    <p class="nav">
+        | <a href="../index.html">Home</a>
+        | <a href="../cv/index.html" class="active-nav">CV</a>
+        | <a href="../thesis/index.html">Thesis</a>
+        | <a href="../projects/index.html">Projects</a>
+        | <a href="../lessons/index.html">Lessons</a>
+        | <a href="../tutoring/index.html">Tutoring</a>
+        | <a href="../roadtrips/index.html">Roadtrips</a>
+	|
+    </p>
+    <hr>
+    <!-- HEADER:END -->
+  <p>Download the whole CV <a href="../assets/cv.pdf">here</a>.</p>
+  <iframe
+    class="pdf-frame"
+    src="../assets/cv.pdf#page=1&toolbar=1"
+    title="CV">
+  </iframe>
+</body>
+</html>

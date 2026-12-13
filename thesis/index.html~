@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Thesis</title>
+  <link rel="icon" href="../assets/logo.png" type="image/png">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .pdf-frame {
+      width:  100%;
+      height: 600px;
+      border: 2px solid #111;
+      border-radius: 6px;
+    }
+  </style>
+  <script id="MathJax-script" async
+    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+  </script>
+</head>
+<body>
+  <!-- HEADER:START -->
+    <div class="header-container">
+        <div class="header-text">
+            <h1>Thomas A. M. Seeger</h1>
+            <p class="credentials">
+                MSc, University of Guelph<br>
+                BSc, University of Waterloo<br>
+                Victoria, British Columbia<br>
+                <a href="mailto:tomssegr@gmail.com">tomssegr@gmail.com</a>
+            </p>
+        </div>
+        <img src="../assets/logo.png" alt="Logo" class="header-img">
+    </div>
+    <hr>
+    <p class="nav">
+        | <a href="../index.html">Home</a>
+        | <a href="../cv/index.html">CV</a>
+        | <a href="../thesis/index.html" class="active-nav">Thesis</a>
+        | <a href="../projects/index.html">Projects</a>
+        | <a href="../lessons/index.html">Lessons</a>
+        | <a href="../tutoring/index.html">Tutoring</a>
+        | <a href="../roadtrips/index.html">Roadtrips</a>
+	|
+    </p>
+    <hr>
+    <!-- HEADER:END -->
+    <p>
+    The solvation free energy (SFE) is defined as the standard free energy change associated with transfering a spcies \(i\) from its vapour phase to its solvant phase at vapour-liquid equilibrium. It is is an important quantity [why?], such as in pharmacology and drug discovery research.
+    </p>
+    It is calculated experimentally in the isobaric-isothermal \(NPT\) ensemble and by <a href="https://en.wikipedia.org/wiki/Molecular_dynamics">molecular dynamics</a> in the grand canonical \(NVT\) ensemble. In chemical engineering textbooks, these two quantities are approximately related by
+    </p>
+    \[
+    \mu^{\mathrm{res},\infty}_i(T,P)\approx RT\ln\gamma^\infty_i(T,P^\mathrm{sat}_\mathrm{solv})+RT\ln\frac{P^\mathrm{sat}_i(T)}{\rho^*_\mathrm{solv}(T,P)RT}
+    \]
+    <p>
+    This thesis is centered on deriving a species \(i\)'s <i>exact</i> SFE \(\mu_{i}^{\mathrm{res}, \infty}\), or more specifically its residual chemical potential at infinite dilution. The exact form of this quantity is
+    </p>
+    \[
+    \begin{equation}
+      \begin{split}
+          \mu_{i}^{\mathrm{res}, \infty}(T,P) &= RT\ln\gamma^\infty_i(T,P^\mathrm{sat}_\mathrm{solv}) \\
+          &\quad+ \int^P_{P^\mathrm{sat}_\mathrm{solv}}\frac{dP}{\bar{\rho}^{\mathrm{ex},\infty}_i(T,P)} \\
+          &\qquad+ RT\ln\frac{\phi^*_{i,\mathrm{liq}}(T,P^\mathrm{sat}_i)P^\mathrm{sat}_i}{\rho^*_\mathrm{solv}(T,P)RT} \\
+          &\quad\qquad+ \int^{P}_{P^\mathrm{sat}_i}\frac{dP}{\rho^*_i(T,P)}
+      \end{split}
+    \end{equation}
+    \]
+    <p>
+      where \(T\) is the temperature, \(P\) is the pressure, \(R\) is the <a href="https://en.wikipedia.org/wiki/Gas_constant">gas constant</a>, \(\gamma\) is the <a href="https://en.wikipedia.org/wiki/Activity_coefficient">activity coefficient</a>, \(\rho\) is the molar density, and \(\phi\) is the <a href="https://en.wikipedia.org/wiki/Fugacity">fugacity coefficient</a>.
+    </p>
+    <p>
+      The superscript \(\mathrm{res}\) indicates a <a href="https://en.wikipedia.org/wiki/Residual_property_(physics)">residual property</a>, \(\infty\) that the system's <a href="https://en.wikipedia.org/wiki/Standard_state">standard state</a> is <a href="https://en.wikipedia.org/wiki/Standard_state#Solutes">with respect to infinite dilution</a>, \(P^\mathrm{sat}\) a <a href="https://en.wikipedia.org/wiki/Vapor_pressure">(saturation) vapour pressure</a>, \(\bar{\rho}\) a <a href="https://en.wikipedia.org/wiki/Partial_molar_property">partial molar property</a>, \(\mathrm{ex}\) an <a href="https://en.wikipedia.org/wiki/Excess_property">excess property</a>, and \(*\) a pure-component property.
+    </p>
+    <p>
+      The subscript \(\mathrm{solv}\) indicates species \(i\)'s solvant, and \(\mathrm{liq}\) a liquid phase, rather than vapour phase, property.
+    </p>
+    <p>
+    In chemical engineering textbooks, this exact equation is approximated as
+    </p>
+    
+    <p>Download the whole thesis <a href="../assets/thesis.pdf">here</a>.</p>
+    <iframe
+      class="pdf-frame"
+      src="../assets/thesis.pdf#page=1&toolbar=1"
+      title="Embedded PDF">
+    </iframe>
+</body>
+</html>

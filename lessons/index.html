@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lessons</title>
+    <link rel="icon" href="../assets/logo.png" type="image/png">
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <!-- HEADER:START -->
+    <div class="header-container">
+        <div class="header-text">
+            <h1>Thomas A. M. Seeger</h1>
+            <p class="credentials">
+                MSc, University of Guelph<br>
+                BSc, University of Waterloo<br>
+                Victoria, British Columbia<br>
+                <a href="mailto:tomssegr@gmail.com">tomssegr@gmail.com</a>
+            </p>
+        </div>
+        <img src="../assets/logo.png" alt="Logo" class="header-img">
+    </div>
+    <hr>
+    <p class="nav">
+        | <a href="../index.html">Home</a>
+        | <a href="../cv/index.html">CV</a>
+        | <a href="../thesis/index.html">Thesis</a>
+        | <a href="../projects/index.html">Projects</a>
+        | <a href="../lessons/index.html" class="active-nav">Lessons</a>
+        | <a href="../tutoring/index.html">Tutoring</a>
+        | <a href="../roadtrips/index.html">Roadtrips</a>
+        |
+    </p>
+    <hr>
+    <!-- HEADER:END -->
+	<h3>Math</h3>
+	<ul>
+		<li><a href="assets/logarithms.pdf">Logarithms</a></li>
+		<li><a href="assets/sums-and-series.pdf">Sums and Series</a></li>
+		<li><a href="assets/derivative-limit-def.pdf">The Limit Definition of a Derivative</a></li>
+		<li><a href="assets/derivatives.pdf">Derivatives</a></li>
+		<li><a href="assets/implicit-differentiation.pdf">Implicit Differentiation</a></li>
+		<li><a href="assets/optimization.pdf">Optimization</a></li>
+		<li><a href="assets/optimization2.pdf">Optimization 2</a></li>
+		<li><a href="assets/integrals.pdf">Integrals</a></li>
+		<li><a href="assets/arctan-derivatives.pdf">Arctan Derivatives and Integrals</a></li>
+		<li><a href="assets/multivariate.pdf">Multivariate</a></li>
+		<li><a href="assets/complex-numbers.pdf">Complex Numbers</a></li>
+	</ul>
+	<h3>Physics</h3>
+	<ul>
+		<li><a href="assets/kinematics.pdf">Kinematics</a></li>
+		<li><a href="assets/momentum.pdf">Momentum</a></li>
+	</ul>
+	<h3>MATLAB</h3>
+	<ul>
+		<li><a href="assets/approx-transcendental.pdf">Approximating Transcendental Functions with Taylor Series</a></li>
+		<li><a href="assets/bisection-false-position.pdf">Bisection and False Position Methods</a></li>
+		<li><a href="assets/newton-polynomials.pdf">Newton Polynomials</a></li>
+	</ul>
+
+	<p>Here's a random one:</p>
+	<iframe
+		id="random-pdf-frame"
+		class="pdf-frame"
+		src="../assets/cv.pdf#page=1&toolbar=1"
+		title="Random PDF">
+	</iframe>
+
+	<script>
+		document.addEventListener("DOMContentLoaded", () => {
+			const links = Array.from(document.querySelectorAll("ul a[href]"));
+			if (!links.length) return;
+
+			const randomLink = links[Math.floor(Math.random() * links.length)];
+			const baseHref = randomLink.getAttribute("href");
+			const iframe = document.getElementById("random-pdf-frame");
+
+			if (iframe && baseHref) {
+				iframe.src = `${baseHref}#page=1&toolbar=1`;
+				iframe.title = `Embedded PDF: ${randomLink.textContent.trim()}`;
+			}
+		});
+	</script>
+</body>
+</html>
