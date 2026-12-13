@@ -31,16 +31,27 @@ a:hover {
 .header-container {
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: flex-start;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.header-text {
+    flex: 1 1 260px; /* shrinks/wraps cleanly on narrow screens */
+    min-width: 0;
 }
 
 .header-img {
-    height: 150px;
-    width: auto;
+    max-width: 225px;
+    height: auto;
+    flex: 0 1 225px; /* caps width on mobile while staying flexible */
 }
 
 .nav {
-    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.6rem;
+    line-height: 1.6;
 }
 
 img {
